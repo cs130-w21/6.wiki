@@ -3,13 +3,19 @@
 *How to deploy*
 
 *User Manual*
+
 In the app, we have different pages. First, the home page looks like the page below.
+We provide local weather for the user if the user allows the app to get location information; otherwise, it will show a welcome.
 !https://github.com/cs130-w21/6/blob/master/screenshots/2.jpg!
-There are 3 buttons that you could click. And we also provide the local weather of the user, if the user allows the app to get the location information, otherwise, it will show the word welcome.
-The first one is on top, the camera buttons, when the user clicks that button, it will ask the user to choose from the gallery or from the camera. If the user chose from the camera, the app will open the camera and allow the user to take a photo, and the gallery will allow the user to select one photo from the photo gallery. Then after the photo has been selected, the user will be redirected to the upload page.
+On this home page, there are 3 buttons that you could click.
+The first one is on top, the camera button. 
+When clicked, it will ask the user to choose from the gallery or from the camera. If the user chose from the camera, the app will open the camera and allow the user to take a photo; and the gallery will allow the user to select one photo from the photo gallery. After the photo has been taken or selected, the user will be redirected to the upload page.
 
-Upload page has an option to insert users' quotes or, users can ask to get a quote from the server. The server will return a quote to the user, which is able to be edited by the user. There is also the upload button that lets the registered user save the image and quote to their own storyline. After upload to the storyline page, it looks like the picture below.
+The upload page has an option to insert text, or the user can ask to get a quote from the server. The server will return a quote to the user, which is able to be edited by the user. There is also an upload button that allows a registered user to save the image and quote, aka story, to his own storyline. After uploading to the storyline page, it looks like the picture below.
 
-On the storyline page, our app will display that the story that the user uploaded before. Clicking the camera button allows users to generate a new story and upload it. If the user didn't have saw the story that had been uploaded before, try refresh the page.
+On the storyline page, our app will display the stories that the user uploaded before. Clicking the camera button allows the user to generate a new story. If a user didn't see updated stories, try the refresh button.
 !https://github.com/cs130-w21/6/blob/master/screenshots/6.jpg!
-Back to the home page, there are two other buttons. One is the Login button and another one is the Register button. If the user has an account, the user can enter the username and password and click the login button to see the storyline. Otherwise, the Register button will let the new users create an account. Make sure after entering the password to use the return key to end. The username needs to be unique, and after all this have fun with our app!
+
+Back to the home page, there are two other buttons to login and register. If the user has an account, the user can enter the username/password and click the login button to see the storyline. Otherwise, the register button will allow a new user to create an account. Make sure to hit the RETURN key after entering the password. The username has to be unique. 
+
+Now, have fun with our app!
