@@ -1,8 +1,4 @@
-*Welcome to the MyStory Wiki!*
-
-*How to deploy*
-
-*User Manual*
+*Welcome to the MyStory User Manual!*
 
 In the app, we have 3 different pages. First, the home page looks like the page below.
 We provide local weather if the user allows the app to get location information; otherwise, it will show a welcome.
