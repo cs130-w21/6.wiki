@@ -8,6 +8,6 @@ there are 3 buttons that you could click. The first one is on top, the camera bu
 
 upload page has an option to insert users' quotes or, users can ask to get a quote from the server. The server will return a quote to the user, which is able to be edited by the user. There is also the upload button that lets the registered user save the image and quote to their own storyline. After upload to the storyline page, it looks like the picture below.
 
-On the storyline page, our app will display that the story that the user uploaded before. Clicking the camera button allows users to generate a new story and upload it.
+On the storyline page, our app will display that the story that the user uploaded before. Clicking the camera button allows users to generate a new story and upload it. If the user didn't have saw the story that had been uploaded before, try the refresh button.
 
-back to the home page, there are two other buttons. One is the Login button and another one is the Register button. If the user has an account, the user can enter the username and password and click the login button to see the storyline. Otherwise, the Register button will let the new users create an account. Make sure after entering the password to use the return key to end. 
+back to the home page, there are two other buttons. One is the Login button and another one is the Register button. If the user has an account, the user can enter the username and password and click the login button to see the storyline. Otherwise, the Register button will let the new users create an account. Make sure after entering the password to use the return key to end. The username needs to be unique, and after all this have fun with our app!
