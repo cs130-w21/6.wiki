@@ -2,6 +2,7 @@
 see the steps below to install and use our app
 
 *How to deploy*
+
 1. Environment Restriction: Android Version 10+ or API 29+
 2. Download our latest Android App to your Android phone or an emulator at: "MyStory.apk":https://github.com/cs130-w21/6/blob/master/MyStory.apk
 
