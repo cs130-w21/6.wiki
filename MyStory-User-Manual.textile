@@ -19,16 +19,16 @@
 
 8. After registration, you'll be automatically logged in.
 9. For return users, make sure to hit the RETURN key after entering the fields.
-10. After logging-in, all your uploaded stories will be displayed here
+10. After logging-in, all your uploaded stories will be displayed here:
 !https://github.com/cs130-w21/6/blob/master/screenshots/4.jpg!
 
 11. Click the camera button on the top and choose an image from your gallery or take a photo from your camera. 
 12. Get a quote from our server based on your input picture or edit the description yourself. 
 13. Upload the story if you wish to save it.
-!https://github.com/cs130-w21/6/blob/master/screenshots/5.jpg
+!https://github.com/cs130-w21/6/blob/master/screenshots/5.jpg!
 
 14. Check all the stories uploaded.
-15. If the stories didn't show as expected, try refreshing the page by clicking the load button:
+15. If the stories didn't show as expected, try refreshing the page by clicking the load button on the topright:
 !https://github.com/cs130-w21/6/blob/master/screenshots/6.jpg!
 
-16. Now, have fun with our app!
+16. Now you're ready to go! Have fun with our app!
