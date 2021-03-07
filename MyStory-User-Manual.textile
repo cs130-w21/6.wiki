@@ -1,10 +1,11 @@
 *Welcome to the MyStory User Manual!*
+see the steps below to install and use our app
 
 *How to deploy*
-
-*User Manual*
 1. Environment Restriction: Android Version 10+ or API 29+
 2. Download our latest Android App to your Android phone or an emulator at: "MyStory.apk":https://github.com/cs130-w21/6/blob/master/MyStory.apk
+
+*User Manual*
 
 3. Install and open the app, the home page looks like the page below:
 !https://github.com/cs130-w21/6/blob/master/screenshots/1.jpg!
