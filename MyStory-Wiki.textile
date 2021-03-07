@@ -4,10 +4,11 @@
 
 *User Manual*
 
-In the app, we have different pages. First, the home page looks like the page below.
-We provide local weather for the user if the user allows the app to get location information; otherwise, it will show a welcome.
+In the app, we have 3 different pages. First, the home page looks like the page below.
+We provide local weather if the user allows the app to get location information; otherwise, it will show a welcome.
 !https://github.com/cs130-w21/6/blob/master/screenshots/2.jpg!
 On this home page, there are 3 buttons that you could click.
+
 The first one is on top, the camera button. 
 When clicked, it will ask the user to choose from the gallery or from the camera. If the user chose from the camera, the app will open the camera and allow the user to take a photo; and the gallery will allow the user to select one photo from the photo gallery. After the photo has been taken or selected, the user will be redirected to the upload page.
 
