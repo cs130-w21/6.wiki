@@ -3,33 +3,33 @@
 *How to deploy*
 
 *User Manual*
-# Environment Restriction: Android Version 10+ or API 29+
-# Download our latest Android App to your Android phone or an emulator at:
+1. Environment Restriction: Android Version 10+ or API 29+
+2. Download our latest Android App to your Android phone or an emulator at:
 !https://github.com/cs130-w21/6/blob/master/MyStory.apk
 
-# Install and open the app, the home page looks like the page below:
+3. Install and open the app, the home page looks like the page below:
 !https://github.com/cs130-w21/6/blob/master/screenshots/1.jpg!
 
-# Grant location permission and turn on your location/GPS setting for local weather display:
+4. Grant location permission and turn on your location/GPS setting for local weather display:
 !https://github.com/cs130-w21/6/blob/master/screenshots/2.jpg!
 
-# Register to have your pictures and quotes uploaded, saved, and displayed.
-# Make sure to hit the RETURN key after entering the fields.
-# The username has to be unique and passwords have to match.
+5. Register to have your pictures and quotes uploaded, saved, and displayed.
+6. Make sure to hit the RETURN key after entering the fields.
+7. The username has to be unique and passwords have to match.
 !https://github.com/cs130-w21/6/blob/master/screenshots/3.jpg!
 
-# After registration, you'll be automatically logged in.
-# For return users, make sure to hit the RETURN key after entering the fields.
-# After logging-in, all your uploaded stories will be displayed here
+8. After registration, you'll be automatically logged in.
+9. For return users, make sure to hit the RETURN key after entering the fields.
+10. After logging-in, all your uploaded stories will be displayed here
 !https://github.com/cs130-w21/6/blob/master/screenshots/4.jpg!
 
-# Click the camera button on the top and choose an image from your gallery or take a photo from your camera. 
-# Get a quote from our server based on your input picture or edit the description yourself. 
-# Upload the story if you wish to save it.
-https://github.com/cs130-w21/6/blob/master/screenshots/5.jpg
+11. Click the camera button on the top and choose an image from your gallery or take a photo from your camera. 
+12. Get a quote from our server based on your input picture or edit the description yourself. 
+13. Upload the story if you wish to save it.
+!https://github.com/cs130-w21/6/blob/master/screenshots/5.jpg
 
-# Check all the stories uploaded.
-# If the stories didn't show as expected, try refreshing the page by clicking the load button:
+14. Check all the stories uploaded.
+15. If the stories didn't show as expected, try refreshing the page by clicking the load button:
 !https://github.com/cs130-w21/6/blob/master/screenshots/6.jpg!
 
-# Now, have fun with our app!
+16. Now, have fun with our app!
