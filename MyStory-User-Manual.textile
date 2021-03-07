@@ -1,18 +1,35 @@
 *Welcome to the MyStory User Manual!*
 
-In the app, we have 3 different pages. First, the home page looks like the page below.
-We provide local weather if the user allows the app to get location information; otherwise, it will show a welcome.
+*How to deploy*
+
+*User Manual*
+# Environment Restriction: Android Version 10+ or API 29+
+# Download our latest Android App to your Android phone or an emulator at:
+!https://github.com/cs130-w21/6/blob/master/MyStory.apk
+
+# Install and open the app, the home page looks like the page below:
+!https://github.com/cs130-w21/6/blob/master/screenshots/1.jpg!
+
+# Grant location permission and turn on your location/GPS setting for local weather display:
 !https://github.com/cs130-w21/6/blob/master/screenshots/2.jpg!
-On this home page, there are 3 buttons that you could click.
 
-The first one is on top, the camera button. 
-When clicked, it will ask the user to choose from the gallery or from the camera. If the user chose from the camera, the app will open the camera and allow the user to take a photo; and the gallery will allow the user to select one photo from the photo gallery. After the photo has been taken or selected, the user will be redirected to the upload page.
+# Register to have your pictures and quotes uploaded, saved, and displayed.
+# Make sure to hit the RETURN key after entering the fields.
+# The username has to be unique and passwords have to match.
+!https://github.com/cs130-w21/6/blob/master/screenshots/3.jpg!
 
-The upload page has an option to insert text, or the user can ask to get a quote from the server. The server will return a quote to the user, which is able to be edited by the user. There is also an upload button that allows a registered user to save the image and quote, aka story, to his own storyline. After uploading to the storyline page, it looks like the picture below.
+# After registration, you'll be automatically logged in.
+# For return users, make sure to hit the RETURN key after entering the fields.
+# After logging-in, all your uploaded stories will be displayed here
+!https://github.com/cs130-w21/6/blob/master/screenshots/4.jpg!
 
-On the storyline page, our app will display the stories that the user uploaded before. Clicking the camera button allows the user to generate a new story. If a user didn't see updated stories, try the refresh button.
+# Click the camera button on the top and choose an image from your gallery or take a photo from your camera. 
+# Get a quote from our server based on your input picture or edit the description yourself. 
+# Upload the story if you wish to save it.
+https://github.com/cs130-w21/6/blob/master/screenshots/5.jpg
+
+# Check all the stories uploaded.
+# If the stories didn't show as expected, try refreshing the page by clicking the load button:
 !https://github.com/cs130-w21/6/blob/master/screenshots/6.jpg!
 
-Back to the home page, there are two other buttons to login and register. If the user has an account, the user can enter the username/password and click the login button to see the storyline. Otherwise, the register button will allow a new user to create an account. Make sure to hit the RETURN key after entering the password. The username has to be unique. 
-
-Now, have fun with our app!
+# Now, have fun with our app!
