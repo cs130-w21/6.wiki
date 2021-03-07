@@ -2,7 +2,7 @@
 
 *How to deploy*
 
-*User manual*
+*User Manual*
 In the app, we have different pages. First, the home page looks like the page below.
 !https://github.com/cs130-w21/6/blob/master/screenshots/2.jpg!
 There are 3 buttons that you could click. And we also provide the local weather of the user, if the user allows the app to get the location information, otherwise, it will show the word welcome.
