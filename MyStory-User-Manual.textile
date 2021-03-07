@@ -1,5 +1,5 @@
 *Welcome to the MyStory User Manual!*
-see the steps below to install and use our app
+Follow the steps below to install and use our app：
 
 *How to deploy*
 
