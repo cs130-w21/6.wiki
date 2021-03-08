@@ -30,7 +30,9 @@ Follow the steps below to install and use our app：
 !https://github.com/cs130-w21/6/blob/master/demo/5.jpg!
 
 14. Check all the stories uploaded.
-15. If the stories didn't show as expected, try refreshing the page by clicking the load button on the topright:
+15. If the stories didn't show as expected, try refreshing the page by clicking the load button on the top-right:
+16. Click the story to have the quote read for you.
+17. Long press the story to delete or view.
 !https://github.com/cs130-w21/6/blob/master/demo/6.jpg!
 
-16. Now you're ready to go! Have fun with our app!
+18. Now you're ready to go! Have fun with our app!
